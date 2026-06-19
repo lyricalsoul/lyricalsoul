@@ -1,32 +1,20 @@
 ## hello 👋
-- 💁 I’m `lyricalsoul` (*a.k.a. [@blueslimee](https://github.com/blueslimee) - lost my 2FA backup code for that account. Oops!*);
-- 👀 I’m interested in Swift, TypeScript, Elixir and Rust;
-- 🌱 I focus on back-end development, especially on high-availability applications and telecommunications;
-- 🙋 I speak Portuguese, English, Spanish, French and I am always learning some other languauge;
-- 🏫 Currently attending [Bowdoin College](https://bowdoin.edu);
-- 🥁 I develop random stuff - most of the times chatbots (such as [lastgram](https://github.com/musicorum-app/lastgram) - the last.fm bot for telegram) and other cool things (such as [ditto](https://github.com/musicorum-app/ditto), a high-speed service for image generation);
+- 💁 I’m `lyricalsoul`, `blueslimee`, or Renan :)
+- 👀 I’m interested in Swift, TypeScript, Elixir and Rust.
+- 🌱 I focus on back-end development, especially on high-availability applications, telecommunications, and networking shenanigans.
+- 🙋 I speak Portuguese, English, Spanish, French and I am always learning some another language.
+- 🏫 Currently attending [Bowdoin College](https://bowdoin.edu) - Go U Bears!
+- 🥁 I develop random stuff - most of the times chatbots (such as [lastgram](https://github.com/musicorum-app/lastgram) - the last.fm bot for telegram) and other cool things (such as [ditto](https://github.com/musicorum-app/ditto), a high-speed service for image generation).
+- 🤖 I play around with AI models whenever I am bored - you can find me over at [HuggingFace](https://huggingface.co/martinsr)!
+- 💭 My dream is to be a niche, A-list blogger over at https://lyricalsoul.io
 - 📫 How to reach me:
   - through Discord ([blueslimee#0511](https://discord.com/users/918911149595045959)),
-  - or through e-mail (`martins.renanr (at) gmail (dot) com`)
-
-## random pretty badges
-![CLion](https://img.shields.io/badge/CLion-000000?style=for-the-badge&logo=clion&logoColor=white)
-![IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![WebStorm](https://img.shields.io/badge/WebStorm-000000?style=for-the-badge&logo=WebStorm&logoColor=white)
-![TeamCity](https://img.shields.io/badge/TeamCity-000000?style=for-the-badge&logo=TeamCity&logoColor=white)
-
-![Erlang](https://img.shields.io/badge/Erlang-A90533?style=for-the-badge&logo=erlang&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-black?style=for-the-badge&logo=rust&logoColor=#E57324)
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+  - or through e-mail (`martinsrenanr (at) icloud (dot) com`)
 
 
 [![My scrobbles](https://lastfm-recently-played.vercel.app/api?user=BlueSlimee)](https://last.fm/user/BlueSlimee)
+
+Want to see what my code looked like when I was a kid? Check out [@blueslimee](https://github.com/blueslimee) - I lost the 2FA backup code for that account. Oops!
 
 <!---
 lyricalsoul/lyricalsoul is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
