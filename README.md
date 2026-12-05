@@ -1,6 +1,7 @@
 ## hello 👋
 
 - 💁 I’m `lyricalsoul`, `blueslimee`, or Renan :)
+- 🏫 I am a Computer Science & Music double major at [Bowdoin College](https://bowdoin.edu) - Go U Bears! 🐻‍❄️
 - 👀 I’m interested in Swift, TypeScript, Elixir and Rust
 - 🌱 I focus on back-end development, especially on high-availability applications, telecommunications, and networking shenanigans
 
