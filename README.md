@@ -7,7 +7,7 @@
 
 ### things I've worked on
 - 🤖 [lastgram](https://github.com/musicorum-app/lastgram): a Last.fm bot for Telegram, written in TypeScript
-- 🐰 [ditto](https://github.com/musicorum-app/ditto): a high-speed image generation service, written in Rust
+- 🐸 [lipslap](https://github.com/lyricalsoul/lipslap): a high-speed image and video generation service, written in Rust (replaced 🐰 [ditto](https://github.com/musicorum-app/ditto), which I also wrote)
 - 🎧 [scrobblrr](https://lyricalsoul.io/scrobblrr): a Last.fm scrobbler for Apple Music, written in Swift
 
 ### also
