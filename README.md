@@ -9,6 +9,7 @@
 - 🤖 [lastgram](https://github.com/musicorum-app/lastgram): a Last.fm bot for Telegram, written in TypeScript
 - 🐸 [lipslap](https://github.com/lyricalsoul/lipslap): a high-speed image and video generation service, written in Rust (replaced 🐰 [ditto](https://github.com/musicorum-app/ditto), which I also wrote)
 - 🎧 [scrobblrr](https://lyricalsoul.io/scrobblrr): a Last.fm scrobbler for Apple Music, written in Swift
+- 👾 [giraê](https://girae.io): a multiplayer gacha game, open source at [lyricalsoul/opengirae](https://github.com/lyricalsoul/opengirae)
 
 ### also
 - 🛠️ Tech Lead for Bowdoin Information Technology's Digital Corps (TeamDynamix API, Apple's GSX, etc.)
